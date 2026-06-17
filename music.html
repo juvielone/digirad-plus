@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigiRad+ | Music</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo-text">
+      DigiRad+
+      <span>Power of Music.</span>
+    </div>
+  </header>
+
+  <nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shows.html">Shows</a></li>
+      <li><a href="music.html" class="active">Music</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <main>
+      <h1>Top Charts</h1>
+      <p>Listen to DigiRad+'s featured tracks — loaded fresh from our playlist. Hit play and enjoy.</p>
+
+      <!-- Audio Player -->
+      <div class="audio-player-wrap">
+        <h2>Now Playing</h2>
+        <div class="track-info">
+          <img id="player-thumb" src="images/placeholder-thumb.jpg" alt="Track thumbnail">
+          <div class="track-meta">
+            <div class="track-title" id="player-title">Select a track</div>
+            <div class="track-artist" id="player-artist">—</div>
+            <div class="track-artist" id="player-genre" style="margin-top:4px;"></div>
+          </div>
+        </div>
+        <audio id="audio-element" controls>
+          Your browser does not support the audio element.
+        </audio>
+        <ul class="playlist" id="playlist"></ul>
+      </div>
+
+    </main>
+
+    <aside>
+      <h3>On Air Now</h3>
+      <p style="font-size:0.9rem;" id="current-show-home">Loading...</p>
+
+      <h3 style="margin-top:20px;">Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shows.html">Programme Schedule</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 DigiRad+ — Digital Radio Plus. All rights reserved.</p>
+    <p style="margin-top:6px;">
+      <a href="#">Contact Us</a> |
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms of Use</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

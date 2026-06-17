@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DigiRad+ | Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo-text">
+      DigiRad+
+      <span>Power of Music.</span>
+    </div>
+  </header>
+
+  <nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shows.html">Shows</a></li>
+      <li><a href="music.html">Music</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <main>
+      <h1>Gallery</h1>
+      <p>A look behind the scenes at DigiRad+ — from live broadcasts to studio sessions and community events.</p>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item" onclick="openLightbox(0)">
+          <img src="images/gallery-1.jpg" alt="DigiRad+ studio session 1">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(1)">
+          <img src="images/gallery-2.jpg" alt="DigiRad+ studio session 2">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(2)">
+          <img src="images/gallery-3.jpg" alt="DigiRad+ live broadcast">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(3)">
+          <img src="images/gallery-4.jpg" alt="DigiRad+ community event">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(4)">
+          <img src="images/gallery-5.jpg" alt="DigiRad+ presenter team">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(5)">
+          <img src="images/gallery-6.jpg" alt="DigiRad+ mixing desk">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(6)">
+          <img src="images/gallery-7.jpg" alt="DigiRad+ on air sign">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(7)">
+          <img src="images/gallery-8.jpg" alt="DigiRad+ broadcast tower">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(8)">
+          <img src="images/gallery-9.jpg" alt="DigiRad+ award night">
+          <div class="overlay">&#43;</div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(9)">
+          <img src="images/gallery-10.jpg" alt="DigiRad+ studio equipment">
+          <div class="overlay">&#43;</div>
+        </div>
+      </div>
+    </main>
+
+    <aside>
+      <h3>On Air Now</h3>
+      <p style="font-size:0.9rem;" id="current-show-home">Loading...</p>
+
+      <h3 style="margin-top:20px;">Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shows.html">Programme Schedule</a></li>
+        <li><a href="music.html">Top Charts</a></li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <button class="lb-prev" onclick="changeLightbox(-1)" aria-label="Previous">&#8249;</button>
+    <img id="lightbox-img" src="" alt="Gallery image enlarged">
+    <button class="lb-next" onclick="changeLightbox(1)" aria-label="Next">&#8250;</button>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 DigiRad+ — Digital Radio Plus. All rights reserved.</p>
+    <p style="margin-top:6px;">
+      <a href="#">Contact Us</a> |
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms of Use</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

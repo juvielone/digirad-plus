@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE playlist SYSTEM "playlist.dtd">
+<playlist>
+  <track id="001">
+    <title>Golden Sunrise</title>
+    <artist>The Morning Collective</artist>
+    <duration format="mm:ss">3:42</duration>
+    <audiofile src="audio/track1.mp3"/>
+    <thumbnail src="images/thumb1.jpg" alt="Golden Sunrise"/>
+    <genre>Pop</genre>
+  </track>
+  <track id="002">
+    <title>City Lights</title>
+    <artist>Nova Street Band</artist>
+    <duration format="mm:ss">4:15</duration>
+    <audiofile src="audio/track2.mp3"/>
+    <thumbnail src="images/thumb2.jpg" alt="City Lights"/>
+    <genre>R&amp;B</genre>
+  </track>
+  <track id="003">
+    <title>Midnight Drive</title>
+    <artist>Echo Lane</artist>
+    <duration format="mm:ss">3:58</duration>
+    <audiofile src="audio/track3.mp3"/>
+    <thumbnail src="images/thumb3.jpg" alt="Midnight Drive"/>
+    <genre>Electronic</genre>
+  </track>
+  <track id="004">
+    <title>Harbour Breeze</title>
+    <artist>The Coastal Sessions</artist>
+    <duration format="mm:ss">4:30</duration>
+    <audiofile src="audio/track4.mp3"/>
+    <thumbnail src="images/thumb4.jpg" alt="Harbour Breeze"/>
+    <genre>Acoustic</genre>
+  </track>
+  <track id="005">
+    <title>Neon Pulse</title>
+    <artist>Frequency Six</artist>
+    <duration format="mm:ss">3:22</duration>
+    <audiofile src="audio/track5.mp3"/>
+    <thumbnail src="images/thumb5.jpg" alt="Neon Pulse"/>
+    <genre>Dance</genre>
+  </track>
+</playlist>

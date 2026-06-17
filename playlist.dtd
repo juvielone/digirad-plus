@@ -1,0 +1,12 @@
+<!ELEMENT playlist (track+)>
+<!ELEMENT track (title, artist, duration, audiofile, thumbnail, genre)>
+<!ATTLIST track id ID #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT artist (#PCDATA)>
+<!ELEMENT duration (#PCDATA)>
+<!ATTLIST duration format CDATA #REQUIRED>
+<!ELEMENT audiofile EMPTY>
+<!ATTLIST audiofile src CDATA #REQUIRED>
+<!ELEMENT thumbnail EMPTY>
+<!ATTLIST thumbnail src CDATA #REQUIRED alt CDATA #REQUIRED>
+<!ELEMENT genre (#PCDATA)>
